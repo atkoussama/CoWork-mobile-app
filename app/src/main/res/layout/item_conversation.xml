@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/element_spacing"
+    app:cardCornerRadius="@dimen/corner_radius_card"
+    app:cardElevation="@dimen/elevation_card"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/card_padding"
+        android:gravity="center_vertical">
+
+        <!-- Avatar -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            android:layout_marginEnd="@dimen/card_padding">
+
+            <ImageView
+                android:id="@+id/iv_conversation_avatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/placeholder_user"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/user_avatar" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- User info and last message -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_conversation_user_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Michel Dupont"
+                android:textSize="@dimen/text_card_title"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginBottom="@dimen/element_spacing" />
+
+            <TextView
+                android:id="@+id/tv_conversation_last_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Perfect, thanks!"
+                android:textSize="@dimen/text_body"
+                android:textColor="@color/text_secondary"
+                android:ellipsize="end"
+                android:maxLines="1" />
+
+        </LinearLayout>
+
+        <!-- Timestamp and unread badge -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginStart="@dimen/element_spacing">
+
+            <TextView
+                android:id="@+id/tv_conversation_timestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9:20 PM"
+                android:textSize="@dimen/text_caption"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tv_unread_count"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:text="2"
+                android:gravity="center"
+                android:background="@drawable/rounded_badge"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_caption"
+                android:textStyle="bold"
+                android:layout_marginTop="@dimen/element_spacing"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

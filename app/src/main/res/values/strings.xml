@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">CoWork</string>
+    <string name="recherche">Recherche</string>
+    <string name="mes_annonces">Mes Annonces</string>
+    <string name="messages">Messages</string>
+    <string name="reservations">Réservations</string>
+    <string name="profil">Profil</string>
+    <string name="deconnexion">DÉCONNEXION</string>
+    <string name="modifier_profil">MODIFIER MON PROFIL</string>
+    <string name="selectionner_langue">Sélectionner la langue</string>
+    <string name="langue_changee">Langue changée. Redémarrage de l\'application...</string>
+    <string name="accueil">Accueil</string>
+    <string name="search_hint">Chercher un espace</string>
+    <string name="filtrer">Filtrer</string>
+    <string name="tous">Tous</string>
+    <string name="solo">Solo</string>
+    <string name="duo">Duo</string>
+    <string name="team">Team</string>
+    <string name="reunion">Réunion</string>
+    <string name="ajouter_images">Ajouter des images (max 5)</string>
+    <string name="images_ajoutees">%d images ajoutées</string>
+    <string name="selectionner_images">Sélectionner des images</string>
+    <string name="space_name">Space Name</string>
+    <string name="space_type">Space Type</string>
+    <string name="price_per_day">Price per Day</string>
+    <string name="location">Location</string>
+    <string name="max_persons">Max Persons</string>
+    <string name="description">Description</string>
+    <string name="images">Images</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="user_avatar">User Avatar</string>
+    <string name="space_image">Space Image</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="@color/card_background"
+        android:pathData="M0,0 L100,0 L100,100 L0,100 Z" />
+    
+    <!-- User icon -->
+    <path
+        android:fillColor="@color/text_hint"
+        android:pathData="M50,20 C38.95,20 30,28.95 30,40 C30,51.05 38.95,60 50,60 C61.05,60 70,51.05 70,40 C70,28.95 61.05,20 50,20 Z M50,30 C56.63,30 62,35.37 62,42 C62,48.63 56.63,54 50,54 C43.37,54 38,48.63 38,42 C38,35.37 43.37,30 50,30 Z M50,65 C28,65 10,78 10,95 L90,95 C90,78 72,65 50,65 Z" />
+    
+</vector>

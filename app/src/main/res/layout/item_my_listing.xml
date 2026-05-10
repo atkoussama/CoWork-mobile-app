@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:id="@+id/ll_main_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_my_listing_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Salle de Réunion"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"/>
+
+        <TextView
+            android:id="@+id/tv_my_listing_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Type: Réunion"
+            android:textColor="@color/gray"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"/>
+
+        <TextView
+            android:id="@+id/tv_my_listing_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prix: 800 DH"
+            android:textColor="@color/accent"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tv_request_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Demandes de réservation: 2"
+            android:textColor="@color/primary"
+            android:layout_marginTop="12dp"
+            android:textStyle="bold"/>
+
+        <LinearLayout
+            android:id="@+id/ll_requests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Edit Button -->
+        <Button
+            android:id="@+id/btn_edit_my_listing"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Edit"
+            android:textColor="@color/dark_blue_primary"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/yellow_primary"
+            android:layout_marginTop="12dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoWork</string>
+    <string name="recherche">Search</string>
+    <string name="mes_annonces">My Listings</string>
+    <string name="messages">Messages</string>
+    <string name="reservations">Reservations</string>
+    <string name="profil">Profile</string>
+    <string name="deconnexion">LOGOUT</string>
+    <string name="modifier_profil">EDIT PROFILE</string>
+    <string name="selectionner_langue">Select Language</string>
+    <string name="langue_changee">Language changed. Restarting application...</string>
+    <string name="accueil">Home</string>
+    <string name="search_hint">Search a space</string>
+    <string name="filtrer">Filter</string>
+    <string name="tous">All</string>
+    <string name="solo">Solo</string>
+    <string name="duo">Duo</string>
+    <string name="team">Team</string>
+    <string name="reunion">Meeting</string>
+    <string name="ajouter_images">Add images (max 5)</string>
+    <string name="images_ajoutees">%d images added</string>
+    <string name="selectionner_images">Select Images</string>
+</resources>

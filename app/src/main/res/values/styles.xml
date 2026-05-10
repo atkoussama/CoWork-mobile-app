@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Theme -->
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dark_blue_primary</item>
+        <item name="colorPrimaryVariant">@color/dark_blue_primary</item>
+        <item name="colorSecondary">@color/yellow_primary</item>
+        <item name="colorSecondaryVariant">@color/light_blue_secondary</item>
+        <item name="colorBackground">@color/dark_blue_primary</item>
+        <item name="android:colorBackground">@color/dark_blue_primary</item>
+        <item name="colorSurface">@color/card_background</item>
+        <item name="colorError">@color/status_error</item>
+        <item name="android:windowBackground">@color/dark_blue_primary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/dark_blue_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- PRIMARY BUTTON STYLE -->
+    <style name="Widget.MyApp.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/dark_blue_primary</item>
+        <item name="android:textSize">@dimen/button_text_size</item>
+        <item name="android:layout_height">@dimen/button_height_primary</item>
+        <item name="backgroundTint">@color/yellow_primary</item>
+        <item name="cornerRadius">@dimen/corner_radius_button</item>
+    </style>
+
+    <!-- SECONDARY BUTTON STYLE -->
+    <style name="Widget.MyApp.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:layout_height">@dimen/button_height_primary</item>
+        <item name="cornerRadius">@dimen/corner_radius_button</item>
+        <item name="strokeColor">@color/divider_outline</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- DANGER BUTTON STYLE -->
+    <style name="Widget.MyApp.Button.Danger" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:layout_height">@dimen/button_height_primary</item>
+        <item name="backgroundTint">@color/status_rejected</item>
+        <item name="cornerRadius">@dimen/corner_radius_button</item>
+    </style>
+
+    <!-- TEXT INPUT STYLE -->
+    <style name="Widget.MyApp.EditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:paddingStart">@dimen/card_padding</item>
+        <item name="android:paddingEnd">@dimen/card_padding</item>
+    </style>
+
+    <!-- CARD STYLE -->
+    <style name="Widget.MyApp.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/corner_radius_card</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardElevation">@dimen/elevation_card</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style>
+
+    <!-- TEXT STYLES -->
+    <style name="TextAppTitle">
+        <item name="android:textSize">@dimen/text_app_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextSectionTitle">
+        <item name="android:textSize">@dimen/text_section_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextCardTitle">
+        <item name="android:textSize">@dimen/text_card_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextBody">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextCaption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextSecondary">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <!-- STATUS BADGE STYLES -->
+    <style name="StatusBadgePending">
+        <item name="android:background">@color/status_pending</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="StatusBadgeConfirmed">
+        <item name="android:background">@color/status_confirmed</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="StatusBadgeRejected">
+        <item name="android:background">@color/status_rejected</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+</resources>

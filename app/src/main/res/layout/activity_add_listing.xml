@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/dark_blue_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <!-- Back button and title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="@dimen/section_spacing">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="@dimen/icon_size_medium"
+                android:layout_height="@dimen/icon_size_medium"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Back"
+                android:background="?attr/selectableItemBackground"
+                android:scaleType="centerInside"
+                android:tint="@color/text_primary"
+                android:layout_marginEnd="@dimen/element_spacing" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add Listing"
+                android:textSize="@dimen/text_section_title"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary" />
+
+        </LinearLayout>
+
+        <!-- Space Name -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/space_name"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="@dimen/card_spacing"
+            app:boxBackgroundColor="@color/input_background"
+            app:hintTextColor="@color/text_hint"
+            app:boxStrokeColor="@color/divider_outline">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_space_name"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:textColor="@color/text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Space Type Dropdown -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/space_type"
+            android:layout_marginBottom="@dimen/card_spacing"
+            app:boxBackgroundColor="@color/input_background"
+            app:hintTextColor="@color/text_hint"
+            app:boxStrokeColor="@color/divider_outline">
+
+            <AutoCompleteTextView
+                android:id="@+id/auto_type"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:inputType="none"
+                android:textColor="@color/text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Price -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/price_per_day"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="@dimen/card_spacing"
+            app:boxBackgroundColor="@color/input_background"
+            app:hintTextColor="@color/text_hint"
+            app:boxStrokeColor="@color/divider_outline">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_space_price"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:inputType="number"
+                android:textColor="@color/text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Location -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/location"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="@dimen/card_spacing"
+            app:boxBackgroundColor="@color/input_background"
+            app:hintTextColor="@color/text_hint"
+            app:boxStrokeColor="@color/divider_outline">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_space_location"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:textColor="@color/text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Max Persons -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/max_persons"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="@dimen/card_spacing"
+            app:boxBackgroundColor="@color/input_background"
+            app:hintTextColor="@color/text_hint"
+            app:boxStrokeColor="@color/divider_outline">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_space_persons"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height"
+                android:inputType="number"
+                android:textColor="@color/text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Description -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/description"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="@dimen/card_spacing"
+            app:boxBackgroundColor="@color/input_background"
+            app:hintTextColor="@color/text_hint"
+            app:boxStrokeColor="@color/divider_outline">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_space_description"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:minLines="3"
+                android:gravity="top|start"
+                android:textColor="@color/text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Images Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/section_spacing">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/images"
+                android:textSize="@dimen/text_card_title"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginBottom="@dimen/element_spacing" />
+
+            <Button
+                android:id="@+id/btn_select_images"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height_primary"
+                android:text="Upload Images"
+                android:textAllCaps="false"
+                android:textColor="@color/dark_blue_primary"
+                android:backgroundTint="@color/yellow_primary"
+                android:layout_marginBottom="@dimen/element_spacing"
+                style="@style/Widget.MaterialComponents.Button" />
+
+        </LinearLayout>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btn_save_listing"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_primary"
+            android:text="Save"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_blue_primary"
+            android:backgroundTint="@color/yellow_primary"
+            android:textSize="@dimen/button_text_size"
+            android:layout_marginBottom="@dimen/section_spacing"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+
+</ScrollView>

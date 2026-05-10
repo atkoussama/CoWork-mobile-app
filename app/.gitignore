@@ -1,0 +1,5 @@
+# Android build output
+/build
+
+# Local configuration
+/local.properties

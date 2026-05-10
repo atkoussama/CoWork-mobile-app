@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/card_spacing"
+    android:layout_marginStart="@dimen/element_spacing"
+    android:layout_marginEnd="@dimen/element_spacing"
+    app:cardCornerRadius="@dimen/corner_radius_card"
+    app:cardElevation="@dimen/elevation_card"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Space Image -->
+        <ImageView
+            android:id="@+id/iv_space_image"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_card_image_height"
+            android:scaleType="centerCrop"
+            android:src="@drawable/placeholder_space"
+            android:contentDescription="@string/space_image" />
+
+        <!-- Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <!-- Name and Price Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="@dimen/element_spacing">
+
+                <TextView
+                    android:id="@+id/tv_space_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text=""
+                    android:textSize="@dimen/text_card_title"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:id="@+id/tv_space_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/yellow_primary"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/text_card_title"
+                    android:layout_marginStart="@dimen/element_spacing" />
+            </LinearLayout>
+
+            <!-- Type Badge -->
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Solo"
+                style="@style/Widget.MaterialComponents.Chip.Action"
+                android:layout_marginBottom="@dimen/element_spacing" />
+
+            <!-- Location -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="@dimen/element_spacing"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_size_small"
+                    android:layout_height="@dimen/icon_size_small"
+                    android:src="@drawable/ic_location"
+                    android:contentDescription="Location"
+                    android:tint="@color/yellow_primary"
+                    android:layout_marginEnd="@dimen/element_spacing" />
+
+                <TextView
+                    android:id="@+id/tv_space_location"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Casablanca"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_body" />
+            </LinearLayout>
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/tv_space_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body"
+                android:layout_marginBottom="@dimen/section_spacing"
+                android:maxLines="2"
+                android:ellipsize="end" />
+
+            <!-- View Details Button -->
+            <Button
+                android:id="@+id/btn_view_details"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:text="View Details"
+                android:textColor="@color/dark_blue_primary"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/yellow_primary"
+                style="@style/Widget.MaterialComponents.Button" />
+
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,29 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+local.properties
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+
+# Build output
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Signing keys
+*.jks
+*.keystore
+
+# Private backend config
+/api/db.php
+
+# Optional environment config
+*.env

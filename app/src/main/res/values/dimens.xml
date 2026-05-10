@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SPACING -->
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="element_spacing">8dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+
+    <!-- CORNER RADIUS -->
+    <dimen name="corner_radius_card">16dp</dimen>
+    <dimen name="corner_radius_button">12dp</dimen>
+    <dimen name="corner_radius_input">12dp</dimen>
+    <dimen name="corner_radius_image">16dp</dimen>
+
+    <!-- BUTTON DIMENSIONS -->
+    <dimen name="button_height_primary">48dp</dimen>
+    <dimen name="button_text_size">14sp</dimen>
+
+    <!-- TEXT SIZES -->
+    <dimen name="text_app_title">22sp</dimen>
+    <dimen name="text_section_title">18sp</dimen>
+    <dimen name="text_card_title">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+
+    <!-- COMPONENT DIMENSIONS -->
+    <dimen name="card_spacing">16dp</dimen>
+    <dimen name="input_height">48dp</dimen>
+    <dimen name="icon_size_small">24dp</dimen>
+    <dimen name="icon_size_medium">32dp</dimen>
+    <dimen name="icon_size_large">48dp</dimen>
+
+    <!-- IMAGE DIMENSIONS -->
+    <dimen name="space_card_image_height">200dp</dimen>
+    <dimen name="profile_avatar_size">80dp</dimen>
+    <dimen name="message_avatar_size">48dp</dimen>
+
+    <!-- ELEVATION -->
+    <dimen name="elevation_card">4dp</dimen>
+
+</resources>
